@@ -1,0 +1,56 @@
+ body { margin: 0; overflow: hidden; font-family: 'Sarabun', sans-serif; background-color: #f0f4f8; }
+        #canvas-container { width: 100vw; height: 100vh; display: block; }
+        
+        /* สไตล์สำหรับป้ายกำกับ (Annotation) */
+        .annotation {
+            position: absolute;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+        }
+
+        .annotation-dot {
+            width: 12px;
+            height: 12px;
+            background-color: #00bceb; /* Cisco Blue */
+            border: 2px solid white;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(0, 188, 235, 0.6);
+        }
+
+        .annotation-line {
+            width: 50px;
+            height: 1px;
+            background-color: #00bceb;
+            transform-origin: left center;
+        }
+
+        .annotation-text {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 8px 12px;
+            border-radius: 4px;
+            border-left: 4px solid #00bceb;
+            font-size: 14px;
+            font-weight: 600;
+            color: #333;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            backdrop-filter: blur(4px);
+            min-width: 150px;
+            margin-left: 10px;
+            transition: opacity 0.3s;
+        }
+
+        .loading-overlay {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: #1a202c;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            z-index: 999;
+            transition: opacity 0.5s;
+        }
